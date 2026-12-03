@@ -49,11 +49,14 @@ export const experience = [
     place: 'Remote',
     period: 'May 2026 – Present',
     points: [
-      'Contributed to 10+ client web projects, building and redesigning responsive websites and landing pages primarily using Svelte.',
-      'Developed and customized 3 Payload CMS websites, enabling clients to manage content such as menus, events, images and property listings.',
-      'Integrated Payload CMS with Rex CRM to synchronize property listings, and developed a Shopify Hydrogen storefront with Shopify Payments setup and checkout testing.',
-      'Deployed client projects to AWS using SST and supported infrastructure and production troubleshooting with Terraform, Route 53, CloudFormation and CloudWatch.',
-      'Worked with clients and the internal team to clarify requirements, communicate progress, test deliverables and coordinate project handovers.',
+      'Delivered 10+ web development projects, building responsive websites using Svelte.',
+      'Developed 3 Payload CMS websites, enabling easy content management for menus, events, images and property listings.',
+      'Integrated Payload CMS with Rex CRM to automate property listing synchronization.',
+      'Built a Shopify Hydrogen storefront, configured Shopify Payments and tested end-to-end checkout.',
+      'Independently developed and deployed a Godown Management System using React, Tailwind CSS, Node.js, Express.js and MongoDB.',
+      'Built inventory dashboards, stock visualizations, Excel reports, role-based access control and audit logging.',
+      'Deployed and maintained applications on AWS using SST, Terraform, Route 53, CloudFormation and CloudWatch.',
+      'Coordinated with the client and internal teams on requirements, progress updates, testing, issue resolution and project handovers.',
     ],
   },
   {
@@ -62,7 +65,7 @@ export const experience = [
     place: 'Remote',
     period: 'Feb 2026 – Apr 2026',
     points: [
-      'Built responsive website interfaces and reusable UI components using Svelte and Tailwind CSS.',
+      'Built responsive interfaces and reusable UI components with Svelte and Tailwind CSS, later converted to a full-time Full Stack role.',
       'Translated design references into polished page layouts and refined responsive behaviour across client websites.',
     ],
   },
@@ -151,7 +154,7 @@ export const achievements: Achievement[] = [
     id: 'aignite-2025',
     title: '16th of 130+ Teams',
     org: 'AIGNITE 2025',
-    detail: "Ranked 16th out of 130+ teams at East India's Largest AI Hackathon.",
+    detail: "Top 13% at East India's Largest AI Hackathon.",
     laurel: 'Hackathon',
   },
 ];
@@ -189,7 +192,7 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     id: 'backend',
-    title: 'Backend & CMS',
+    title: 'Backend & Data',
     subtitle: 'Server-side logic & content',
     skills: [
       { name: 'Node.js', mono: 'No' },
@@ -201,7 +204,7 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     id: 'cloud',
-    title: 'Cloud & Infra',
+    title: 'Cloud & DevOps',
     subtitle: 'Shipping & production',
     skills: [
       { name: 'AWS', mono: 'Aw' },
@@ -210,6 +213,7 @@ export const skillCategories: SkillCategory[] = [
       { name: 'CloudFormation', mono: 'Cf' },
       { name: 'CloudWatch', mono: 'Cw' },
       { name: 'Route 53', mono: 'R5' },
+      { name: 'Docker', mono: 'Dk' },
     ],
   },
   {
@@ -219,12 +223,12 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       { name: 'Git', mono: 'Gt' },
       { name: 'GitHub', mono: 'Gh' },
-      { name: 'Docker', mono: 'Dk' },
       { name: 'Postman', mono: 'Pm' },
       { name: 'Figma', mono: 'Fg' },
       { name: 'Netlify', mono: 'Nf' },
       { name: 'Vercel', mono: 'Vc' },
       { name: 'Shopify Hydrogen', mono: 'Sh' },
+      { name: 'Shopify Payments', mono: 'Sp' },
     ],
   },
 ];
@@ -234,7 +238,7 @@ export const skillEvidence: Record<string, string[]> = {
   JavaScript: ['Zapify client projects', 'Athlyn dashboards', 'Godown Management System'],
   HTML5: ['Zapify client websites'],
   CSS3: ['Zapify client websites'],
-  Svelte: ['10+ client projects', '3 Payload CMS websites'],
+  Svelte: ['10+ web projects', '3 Payload CMS websites'],
   'React.js': ['Athlyn dashboards', 'Godown Management System', 'Tumor Tracer'],
   'Tailwind CSS': ['Athlyn', 'Godown Management System', 'Tumor Tracer'],
   'Responsive Web Design': ['Zapify client projects', 'Athlyn'],
@@ -257,6 +261,7 @@ export const skillEvidence: Record<string, string[]> = {
   Netlify: ['Tumor Tracer deploy'],
   Vercel: ['This portfolio'],
   'Shopify Hydrogen': ['Zapify storefront'],
+  'Shopify Payments': ['Zapify storefront checkout'],
 };
 
 export type Episode = {
@@ -356,7 +361,7 @@ export const seasons: Season[] = [
       {
         code: 'S04 E01',
         title: 'The Builder',
-        description: 'Contributed to 10+ client web projects, building and redesigning responsive websites and landing pages primarily using Svelte.',
+        description: 'Delivered 10+ web development projects, building responsive websites using Svelte.',
         tags: ['Svelte', '10+ projects', 'Client work'],
         runtime: 'May 2026 – Present',
         palette: crimson,
@@ -364,7 +369,7 @@ export const seasons: Season[] = [
       {
         code: 'S04 E02',
         title: 'The CMS Engineer',
-        description: 'Developed and customized 3 Payload CMS websites, integrated Rex CRM to sync property listings, and shipped a Shopify Hydrogen storefront with Payments.',
+        description: 'Developed 3 Payload CMS websites, integrated Rex CRM to sync property listings, and shipped a Shopify Hydrogen storefront with Payments and end-to-end checkout testing.',
         tags: ['Payload CMS', 'Rex CRM', 'Shopify Hydrogen'],
         runtime: 'Zapify Australia',
         palette: amber,
@@ -372,7 +377,7 @@ export const seasons: Season[] = [
       {
         code: 'S04 E03',
         title: 'The Deployer',
-        description: 'Deployed client projects to AWS using SST and supported infrastructure and production troubleshooting with Terraform, Route 53, CloudFormation and CloudWatch.',
+        description: 'Deployed and maintained applications on AWS using SST, Terraform, Route 53, CloudFormation and CloudWatch.',
         tags: ['AWS', 'SST', 'Terraform', 'Route 53'],
         runtime: 'Production',
         palette: ocean,
@@ -380,7 +385,7 @@ export const seasons: Season[] = [
       {
         code: 'S04 E04',
         title: 'The Partner',
-        description: 'Worked with clients and the internal team to clarify requirements, communicate progress, test deliverables and coordinate project handovers.',
+        description: 'Coordinated with the client and internal teams on requirements, progress updates, testing, issue resolution and project handovers.',
         tags: ['Client collaboration', 'Testing', 'Handover'],
         runtime: 'Zapify Australia',
         palette: jade,
@@ -394,7 +399,7 @@ export type TopPick = { label: string; title: string; detail: string; palette: P
 export const topPicks: TopPick[] = [
   { label: 'Role', title: 'Full Stack Developer', detail: 'Svelte, React & the MERN stack', palette: crimson },
   { label: 'Launch', title: 'Godown Management System', detail: 'Live MERN warehouse platform', palette: amber },
-  { label: 'Hackathon', title: 'AIGNITE 2025', detail: '16th of 130+ teams', palette: jade },
+  { label: 'Hackathon', title: 'AIGNITE 2025', detail: '16th of 130+ teams · top 13%', palette: jade },
   { label: 'Client work', title: '10+ Projects', detail: 'Delivered at Zapify Australia', palette: ocean },
   { label: 'CMS', title: '3 Payload CMS Sites', detail: 'Menus, events, property listings', palette: violet },
   { label: 'Commerce', title: 'Shopify Hydrogen', detail: 'Storefront, Payments, checkout testing', palette: amber },
@@ -433,7 +438,7 @@ export const introSlides: IntroSlide[] = [
   {
     kicker: 'Achievements',
     title: 'Top Moment',
-    lines: ["AIGNITE 2025 — 16th of 130+ teams", "East India's Largest AI Hackathon"],
+    lines: ["AIGNITE 2025 — 16th of 130+ teams (top 13%)", "East India's Largest AI Hackathon"],
   },
   {
     kicker: 'Cloud',

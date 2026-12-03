@@ -393,6 +393,15 @@ Status: `Not started` / `In progress` / `Done`
 - Verified no rect intersection at 320×568, 360×640, 390×844, 667×375, 740×360, 844×390, 768×1024, 1440×900; desktop type unchanged (240px at 1440).
 - Build + lint green; 0 console errors. **Not committed / not pushed.**
 
+**Resume sync (2026-12-03)** — site data aligned with the updated LaTeX resume:
+- Skills: `Backend & CMS` → **Backend & Data**; `Cloud & Infra` → **Cloud & DevOps** with Docker moved in; `Shopify Payments` added to Tools (Netlify/Vercel kept — both are real deployments, just not on the CV).
+- `experience[0].points`: 5 merged bullets → the resume's 8 (this is what the on-page resume sheet renders); Zapify internship bullet notes the conversion to full-time.
+- Season 4 episodes reworded to the resume ("Delivered 10+ web development projects…", Shopify Payments + end-to-end checkout, AWS maintained, client coordination).
+- Achievement: detail now "Top 13% at East India's Largest AI Hackathon." (the card title already carries 16th of 130+); Top Picks and Play Intro show `top 13%`.
+- Hero meta: `10+ Client Projects` → `10+ Web Projects`; skills aside no longer mentions certifications.
+- Verified at 1440 and 390: 5 skill categories (3/5/5/7/8), S04 = 4 episodes, 8 bullets in the resume sheet, no horizontal overflow, expander works, 0 console errors.
+- **Not committed / not pushed.**
+
 ## 8. Assets
 
 1. **Cutout** — `assets-src/portrait-4x.webp` (3072×5460, ARGB alpha) is the preferred source, with `assets-src/portrait.png` as fallback. `npm run portrait` trims it, crops the top head-and-shoulders slice, adds the reference side padding, and writes `public/assets/portrait-720.webp` (720×677) + `portrait-420.webp` (420×395); `profile.portrait` points at the 720 variant. Re-run the script if the source is replaced.
@@ -447,6 +456,10 @@ Status: `Not started` / `In progress` / `Done`
 | 2026-11-28 | Favicon | `favicon.ico` regenerated from `favicon.svg` at 16–256px; compressed to PNG-frame ICO (8.5 KB); links cache-busted with `?v=20261128b` | Pushed |
 | 2026-11-28 | Final pass | Portrait sources moved to `assets-src/`; project screenshots + unused About/availability data removed; Originals mobile overflow fixed | Verified: 7 widths, 4 profiles, reduced motion, build/lint, 0 errors; not committed/pushed |
 | 2026-11-28 | Bug fixes | Profile avatar recropped to the face; SKIP INTRO moved into the letterbox bar + short-screen title cap | No overlap at 8 viewports; build/lint green; not committed/pushed |
+| 2026-12-03 | Resume sync | Site data aligned with the updated LaTeX resume: skills, 8 Zapify bullets, S04 copy, top 13%, hero meta | Verified desktop + mobile; build/lint green; not committed/pushed |
+| 2026-12-03 | Info icon | Hero “More info” glyph replaced with the Bootstrap `bi-info-circle` SVG (24px inside the 48px ring) | Desktop + mobile checked; build/lint green; not committed/pushed |
+| 2026-12-03 | Header + footer | “A SERIES” baseline-aligned with the nav links (flex + leading-none); redundant Email CTA replaced by a Resume button that opens the resume viewer | Verified 1440/390; build/lint green; not committed/pushed |
+| 2026-12-03 | SEO | Description/OG/Twitter refreshed (152 chars); `knowsAbout` 13 → 26 resume skills; `award` added (AIGNITE top 13%); sitemap lastmod → 2026-12-03 | JSON-LD parsed + rendered, build/lint green; H1/title/ProfilePage left as-is; not committed/pushed |
 | 2026-11-27 | Dates | Confirmed Zapify internship Feb–Apr 2026 and May 2026 full-time conversion | Data already matched; plan discrepancy resolved |
 | 2026-11-27 | Plan | `PLAN.md` moved to repo root and kept as living doc | Review Phase 1 before Phase 2 |
 
