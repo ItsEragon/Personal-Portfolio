@@ -161,7 +161,7 @@ export default function Hero({ onPlay, onResume, profileId }: { onPlay: () => vo
                 onClick={() => scrollTo('#originals')}
                 className="glass flex min-h-12 items-center gap-3 rounded-md px-6 py-3 text-[15px] font-semibold text-bone transition hover:bg-white/15 sm:px-8"
               >
-                <span className="text-xl leading-none">＋</span> My Work
+                <span className="text-xl leading-none">+</span> My Work
               </button>
             )}
           </Magnetic>
@@ -169,9 +169,12 @@ export default function Hero({ onPlay, onResume, profileId }: { onPlay: () => vo
             type="button"
             onClick={() => scrollTo('#about')}
             aria-label="More info"
-            className="flex h-12 w-12 items-center justify-center rounded-full border border-white/30 text-lg text-bone transition hover:border-bone hover:bg-white/10"
+            className="group flex h-12 w-12 items-center justify-center rounded-full border border-white/30 text-bone/80 transition hover:border-bone hover:bg-white/10 hover:text-bone focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-bone"
           >
-            ⓘ
+            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden className="h-6 w-6">
+              <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16" />
+              <path d="m8.93 6.588-2.29.287-.082.38.45.083c.294.07.352.176.288.469l-.738 3.468c-.194.897.105 1.319.808 1.319.545 0 1.178-.252 1.465-.598l.088-.416c-.2.176-.492.246-.686.246-.275 0-.375-.193-.304-.533zM9 4.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0" />
+            </svg>
           </button>
         </motion.div>
       </motion.div>

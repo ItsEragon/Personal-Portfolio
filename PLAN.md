@@ -457,6 +457,7 @@ Status: `Not started` / `In progress` / `Done`
 | 2026-11-28 | Final pass | Portrait sources moved to `assets-src/`; project screenshots + unused About/availability data removed; Originals mobile overflow fixed | Verified: 7 widths, 4 profiles, reduced motion, build/lint, 0 errors; not committed/pushed |
 | 2026-11-28 | Bug fixes | Profile avatar recropped to the face; SKIP INTRO moved into the letterbox bar + short-screen title cap | No overlap at 8 viewports; build/lint green; not committed/pushed |
 | 2026-12-03 | Resume sync | Site data aligned with the updated LaTeX resume: skills, 8 Zapify bullets, S04 copy, top 13%, hero meta | Verified desktop + mobile; build/lint green; not committed/pushed |
+| 2026-12-03 | Info icon | Hero “More info” glyph replaced with the Bootstrap `bi-info-circle` SVG (24px inside the 48px ring) | Desktop + mobile checked; build/lint green; not committed/pushed |
 | 2026-11-27 | Dates | Confirmed Zapify internship Feb–Apr 2026 and May 2026 full-time conversion | Data already matched; plan discrepancy resolved |
 | 2026-11-27 | Plan | `PLAN.md` moved to repo root and kept as living doc | Review Phase 1 before Phase 2 |
 
