@@ -114,7 +114,15 @@ function Series() {
                 {sections[id]}
               </Scene>
             ))}
-            <FinalCTA onReplay={() => { setProject(null); setResumeOpen(false); setPlaying(false); setStage('opening'); }} />
+            <FinalCTA
+              onResume={() => setResumeOpen(true)}
+              onReplay={() => {
+                setProject(null);
+                setResumeOpen(false);
+                setPlaying(false);
+                setStage('opening');
+              }}
+            />
           </main>
         </motion.div>
       )}
