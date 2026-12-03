@@ -459,6 +459,7 @@ Status: `Not started` / `In progress` / `Done`
 | 2026-12-03 | Resume sync | Site data aligned with the updated LaTeX resume: skills, 8 Zapify bullets, S04 copy, top 13%, hero meta | Verified desktop + mobile; build/lint green; not committed/pushed |
 | 2026-12-03 | Info icon | Hero “More info” glyph replaced with the Bootstrap `bi-info-circle` SVG (24px inside the 48px ring) | Desktop + mobile checked; build/lint green; not committed/pushed |
 | 2026-12-03 | Header + footer | “A SERIES” baseline-aligned with the nav links (flex + leading-none); redundant Email CTA replaced by a Resume button that opens the resume viewer | Verified 1440/390; build/lint green; not committed/pushed |
+| 2026-12-03 | SEO | Description/OG/Twitter refreshed (152 chars); `knowsAbout` 13 → 26 resume skills; `award` added (AIGNITE top 13%); sitemap lastmod → 2026-12-03 | JSON-LD parsed + rendered, build/lint green; H1/title/ProfilePage left as-is; not committed/pushed |
 | 2026-11-27 | Dates | Confirmed Zapify internship Feb–Apr 2026 and May 2026 full-time conversion | Data already matched; plan discrepancy resolved |
 | 2026-11-27 | Plan | `PLAN.md` moved to repo root and kept as living doc | Review Phase 1 before Phase 2 |
 
