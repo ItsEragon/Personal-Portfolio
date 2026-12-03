@@ -36,7 +36,7 @@ export default function Hero({ onPlay, onResume, profileId }: { onPlay: () => vo
   const chipY = useTransform(py, [-1, 1], [12, -12]);
   const glowX = useTransform(px, [-1, 1], ['-6%', '6%']);
 
-  const meta = ['2022 – 2025', 'B.Sc. Computer Science', `${projects.length} Originals`, '10+ Client Projects'];
+  const meta = ['2022 – 2025', 'B.Sc. Computer Science', `${projects.length} Originals`, '10+ Web Projects'];
 
   const floating = [
     { text: education[0].score, sub: 'B.Sc. Computer Science', pos: 'left-[2%] top-[30%]', depth: 1 },
